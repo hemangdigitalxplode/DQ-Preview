@@ -1,0 +1,3 @@
+[submodule "src/templates"]
+	path = src/templates
+	url = https://cyfridtech@gitlab.com/cyfridtech/dq-templates.git

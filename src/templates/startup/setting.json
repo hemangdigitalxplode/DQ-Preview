@@ -1,0 +1,1067 @@
+{
+  "templateId": "startup",
+  "theme": {
+    "fontFamily": "[Google font families]",
+    "name": "[Theme name - examples:- 'Pink Theme', 'Ocean Blue', 'Emerald Green', 'Purple Elegance', 'Sunset Orange', 'Rose Gold']",
+    "buttonStyle": "[Select button style: 'square', 'semi_round', 'rounded' - choose one]"
+  },
+  "availableComponents": [
+    {
+      "name": "Navbar",
+      "description": "Navigation bar with menu items, and CTA button"
+    },
+    {
+      "name": "Hero",
+      "description": "Main hero section with title, description, and action buttons"
+    },
+    {
+      "name": "About",
+      "description": "About section with description, features, and image"
+    },
+    {
+      "name": "Projects",
+      "description": "Portfolio/projects showcase with grid layout"
+    },
+    {
+      "name": "Testimonials",
+      "description": "Customer testimonials with ratings and photos"
+    },
+    {
+      "name": "Contact",
+      "description": "Contact form with name, email, phone, and message fields"
+    },
+    {
+      "name": "Footer",
+      "description": "Footer with company info, links, and social media"
+    }
+  ],
+  "multiPageStructure": [
+    {
+      "page": "home",
+      "components": [
+        "hero-banner",
+        "service",
+        "team",
+        "about",
+        "testimonial",
+        "get-started"
+      ]
+    },
+    {
+      "page": "about",
+      "components": ["mission-vision", "timeline"]
+    },
+    {
+      "page": "services",
+      "components": ["service-hero-banner", "service"]
+    },
+    {
+      "page": "contact",
+      "components": ["contact"]
+    }
+  ],
+  "contentDistributionStrategy": {
+    "homePage": {
+      "hero-banner": "Include a main title proposition, a subtitle with a brief company overview (2–3 sentences), one image according to business logic, and a primary call-to-action (buttons)",
+      "service": "EXACTLY 6 featured products/services (MANDATORY - must be 6 items) Brief company overview (2-3 sentences)",
+      "team": "EXACTLY 3 top temam members (MANDATORY - must be 3 items)",
+      "about": "EXACTLY 3 detailed overview company (MANDATORY - must be 3 items)",
+      "testimonial": "EXACTLY 3 top customers reviews (MANDATORY - must be 3 items)",
+      "get-started": "Include a main title proposition, a subtitle with a brief company overview (2–3 sentences)"
+    },
+    "aboutPage": {
+      "mission-vision": "Company story and mission and EXACTLY 3 featured",
+      "timeline": "EXACTLY 4 Detailed company history (MANDATORY - must be 4 items)"
+    },
+    "servicesPage": {
+      "service-hero-banner": "Service overview and benefits",
+      "service": "EXACTLY 6 Complete service/product catalog (6 items)"
+    },
+    "contactPage": {
+      "contact": "Contact information and availability"
+    }
+  },
+  "globalComponents": [
+    {
+      "name": "header",
+      "style": {},
+      "props": {
+        "image": {
+          "value": "[Image URL (Logo URL) - based on business logic (Business logic according logo)]",
+          "alt": "[Image Alt Text | text]",
+          "keyword": "[Image - based on business logic and Category]",
+          "style": {}
+        },
+        "navLinks": [
+          { "label": "Home", "href": "home", "style": {} },
+          { "label": "About", "href": "about", "style": {} },
+          { "label": "Services", "href": "services", "style": {} },
+          { "label": "Contact", "href": "contact", "style": {} }
+        ]
+      }
+    },
+    {
+      "name": "footer",
+      "style": {},
+      "props": {
+        "image": {
+          "value": "[Image URL (Logo URL) - based on business logic (Business logic according logo)]",
+          "alt": "[Image Alt Text | text]",
+          "keyword": "[Image - based on business logic and Category]",
+          "style": {}
+        },
+        "links": [
+          { "label": "[Home label]", "href": "[Home link]", "style": {} },
+          { "label": "[About label]", "href": "[About link]", "style": {} },
+          {
+            "label": "[Services label]",
+            "href": "[Services link]",
+            "style": {}
+          },
+          { "label": "Contact", "href": "contact", "style": {} }
+        ],
+        "email": {
+          "label": "",
+          "href": "[Email - based on business logic]",
+          "style": {}
+        },
+        "phone": {
+          "label": "",
+          "href": "[Mobile number - based on business logic]",
+          "style": {}
+        },
+        "address": {
+          "label": "",
+          "href": "[Address - based on business logic]",
+          "style": {}
+        },
+        "copyRight": { "value": "[copyRight text]", "style": {} },
+        "copyRightLinks": [
+          {
+            "href": "[English - link]",
+            "label": "English",
+            "style": {}
+          },
+          {
+            "href": "[Privacy Policy - link]",
+            "label": "Privacy Policy",
+            "style": {}
+          },
+          {
+            "href": "[Support - link]",
+            "label": "Support",
+            "style": {}
+          }
+        ],
+        "socialLinks": [
+          {
+            "href": "[Facebook - link]",
+            "label": "facebook",
+            "style": {}
+          },
+          {
+            "href": "[Facebook - link]",
+            "label": "instagram",
+            "style": {}
+          },
+          {
+            "href": "[Facebook - link]",
+            "label": "twitter",
+            "style": {}
+          }
+        ],
+        "brandTitle": {
+          "value": "[Brand Title - based on business logic]",
+          "style": {}
+        },
+        "brandText": {
+          "value": "[Brand sub title - based on business logic (1–2 sentences)]",
+          "style": {}
+        }
+      }
+    }
+  ],
+  "pages": [
+    {
+      "slug": "home",
+      "title": "[Title - page specific based on business logic]",
+      "seo": {
+        "title": "[SEO Title - page specific based on business logic]",
+        "description": "[SEO Description - page specific based on business logic (2–3 sentences)]"
+      },
+      "components": [
+        {
+          "name": "hero-banner",
+          "order": 0,
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[Subtitle - based on business logic (2-3 sentences)]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "buttons": [
+              {
+                "value": "[Primary button label - based on business logic]",
+                "href": "[Primary button link - based on business logic]",
+                "variant": "primary",
+                "style": {}
+              },
+              {
+                "value": "[Secondary button label - based on business logic]",
+                "href": "[Secondary button link - based on business logic]",
+                "variant": "secondary",
+                "style": {}
+              }
+            ],
+            "alignment": {
+              "value": "[Alignment (left/center/right) - based on business logic]",
+              "style": {}
+            },
+            "className": "[Custom CSS classes - based on business logic]"
+          }
+        },
+        {
+          "name": "service",
+          "order": 1,
+          "props": {
+            "title": {
+              "value": "Services",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[subTitle - based on business logic for services (2-3 sentences)]",
+              "style": {}
+            },
+            "items": [
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "team",
+          "order": 2,
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[Subtitle - based on business logic]",
+              "style": {}
+            },
+            "items": [
+              {
+                "name": {
+                  "value": "[Guest name - based on business logic]",
+                  "style": {}
+                },
+                "role": {
+                  "value": "[Guest role or designation - based on business logic]",
+                  "style": {}
+                },
+                "message": {
+                  "value": "[Guest testimonial message - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "image": {
+                  "value": "[Guest image URL - based on business logic]",
+                  "alt": "[Guest image alt text - based on business logic]",
+                  "keyword": "[Image - based on business logic and Category]",
+                  "style": {}
+                },
+                "socialLinks": [
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "facebook",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "instagram",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "twitter",
+                    "style": {}
+                  }
+                ]
+              },
+              {
+                "name": {
+                  "value": "[Guest name - based on business logic]",
+                  "style": {}
+                },
+                "role": {
+                  "value": "[Guest role or designation - based on business logic]",
+                  "style": {}
+                },
+                "message": {
+                  "value": "[Guest testimonial message - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "image": {
+                  "value": "[Guest image URL - based on business logic]",
+                  "alt": "[Guest image alt text - based on business logic]",
+                  "keyword": "[Image - based on business logic and Category]",
+                  "style": {}
+                },
+                "socialLinks": [
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "facebook",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "instagram",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "twitter",
+                    "style": {}
+                  }
+                ]
+              },
+              {
+                "name": {
+                  "value": "[Guest name - based on business logic]",
+                  "style": {}
+                },
+                "role": {
+                  "value": "[Guest role or designation - based on business logic]",
+                  "style": {}
+                },
+                "message": {
+                  "value": "[Guest testimonial message - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "image": {
+                  "value": "[Guest image URL - based on business logic]",
+                  "alt": "[Guest image alt text - based on business logic]",
+                  "keyword": "[Image - based on business logic and Category]",
+                  "style": {}
+                },
+                "socialLinks": [
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "facebook",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "instagram",
+                    "style": {}
+                  },
+                  {
+                    "href": "[Facebook - link]",
+                    "label": "twitter",
+                    "style": {}
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "about",
+          "order": 3,
+          "style": {},
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic (2-3 sentences)]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "tabs": [
+              { "id": 0, "label": "About Us" },
+              { "id": 1, "label": "Our Mission" },
+              { "id": 2, "label": "Our Vision" }
+            ],
+            "items": [
+              {
+                "id": 0,
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description html text - based on business logic (2-3 paragraph)]",
+                  "style": {}
+                },
+                "images": [
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  },
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  }
+                ]
+              },
+              {
+                "id": 1,
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description html text - based on business logic (2-3 paragraph)]",
+                  "style": {}
+                },
+                "images": [
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  },
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  }
+                ]
+              },
+              {
+                "id": 2,
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description text - based on business logic (2–3 sentences)]",
+                  "style": {}
+                },
+                "images": [
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  },
+                  {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image alt text - based on business logic]",
+                    "keyword": "[Image - based on business logic and Category]",
+                    "style": {}
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "testimonial",
+          "order": 5,
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[subTitle text - based on business logic]",
+              "style": {}
+            },
+            "items": [
+              {
+                "name": { "value": "Radhika", "style": {} },
+                "role": { "value": "Food Enthusiast", "style": {} },
+                "message": {
+                  "value": "[Message text - based on business logic (5–6 sentences)]",
+                  "style": {}
+                },
+                "image": {
+                  "value": "[Image URL - based on business logic]",
+                  "alt": "[Image alt text - based on business logic]",
+                  "keyword": "[Image - based on business logic and Category]",
+                  "style": {}
+                },
+                "socialLinks": [
+                  { "facebook": "[Facebook link - based on business logic]" },
+                  { "instagram": "[Instagram link - based on business logic]" },
+                  { "twitter": "[Twitter link - based on business logic]" }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "get-started",
+          "order": 5,
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic (2–3 sentences)]",
+              "style": {}
+            },
+            "email": {
+              "value": "[Email - based on business logic or provided email in contact]",
+              "style": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "[Title - page specific based on business logic]",
+      "seo": {
+        "title": "[SEO Title - page specific based on business logic]",
+        "description": "[SEO Description - page specific based on business logic (2–3 sentences)]"
+      },
+      "components": [
+        {
+          "name": "mission-vision",
+          "order": 0,
+          "style": {},
+          "props": {
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic (5–6 sentences)]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "features": [
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "timeline",
+          "order": 1,
+          "style": {},
+          "props": {
+            "title": {
+              "value": "[Main title - based on business logic]",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[Subtitle - based on business logic (2–3 sentences)]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "timelineItems": [
+              {
+                "date": {
+                  "value": "[Timeline date - based on business logic]",
+                  "style": {}
+                },
+                "title": {
+                  "value": "[Timeline title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Timeline description - based on business logic (2–3 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                },
+                "position": "[Position (left or right) - based on business logic]"
+              },
+              {
+                "date": {
+                  "value": "[Timeline date - based on business logic]",
+                  "style": {}
+                },
+                "title": {
+                  "value": "[Timeline title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Timeline description - based on business logic (2–3 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                },
+                "position": "[Position (left or right) - based on business logic]"
+              },
+              {
+                "date": {
+                  "value": "[Timeline date - based on business logic]",
+                  "style": {}
+                },
+                "title": {
+                  "value": "[Timeline title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Timeline description - based on business logic (2–3 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                },
+                "position": "[Position (left or right) - based on business logic]"
+              },
+              {
+                "date": {
+                  "value": "[Timeline date - based on business logic]",
+                  "style": {}
+                },
+                "title": {
+                  "value": "[Timeline title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Timeline description - based on business logic (2–3 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                },
+                "position": "[Position (left or right) - based on business logic]"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "title": "[Title - page specific based on business logic]",
+      "seo": {
+        "title": "[SEO Title - page specific based on business logic]",
+        "description": "[SEO Description - page specific based on business logic (2–3 sentences)]"
+      },
+      "components": [
+        {
+          "name": "service-hero-banner",
+          "order": 0,
+          "style": {},
+          "props": {
+            "tag": {
+              "value": "[Section tag - based on business logic]",
+              "style": {}
+            },
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "buttons": [
+              {
+                "label": "[Primary button label - based on business logic]",
+                "href": "[Primary button link - based on business logic]",
+                "variant": "primary",
+                "style": {}
+              },
+              {
+                "label": "[Secondary button label - based on business logic]",
+                "href": "[Secondary button link - based on business logic]",
+                "variant": "outline",
+                "style": {}
+              }
+            ],
+            "testimonial": {
+              "quote": {
+                "value": "[Testimonial quote - based on business logic]",
+                "style": {}
+              },
+              "author": {
+                "value": "[Author name - based on business logic]",
+                "style": {}
+              },
+              "role": {
+                "value": "[Author role or designation - based on business logic]",
+                "style": {}
+              }
+            },
+            "className": "[Custom CSS classes - based on business logic]"
+          }
+        },
+        {
+          "name": "service",
+          "order": 1,
+          "style": {},
+          "props": {
+            "eyebrow": {
+              "value": "[Section label - based on business logic]",
+              "style": {}
+            },
+            "title": {
+              "value": "[Main title - based on business logic]",
+              "style": {}
+            },
+            "subTitle": {
+              "value": "[Subtitle or supporting text - based on business logic]",
+              "style": {}
+            },
+            "items": [
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              },
+              {
+                "title": {
+                  "value": "[Title - based on business logic]",
+                  "style": {}
+                },
+                "description": {
+                  "value": "[Description - based on business logic (1-2 sentences)]",
+                  "style": {}
+                },
+                "icon": {
+                  "type": "fontawesome",
+                  "value": "[Font Awesome icon name based on title]",
+                  "library": "fas",
+                  "style": {}
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "[Title - page specific based on business logic]",
+      "seo": {
+        "title": "[SEO Title - page specific based on business logic]",
+        "description": "[SEO Description - page specific based on business logic (2–3 sentences)]"
+      },
+      "components": [
+        {
+          "name": "contact",
+          "order": 0,
+          "style": {},
+          "props": {
+            "tag": {
+              "value": "[Section tag - based on business logic]",
+              "style": {}
+            },
+            "title": {
+              "value": "[Title - based on business logic]",
+              "style": {}
+            },
+            "content": {
+              "value": "[Content text - based on business logic (4–5 sentences)]",
+              "style": {}
+            },
+            "image": {
+              "value": "[Image URL - based on business logic]",
+              "alt": "[Image alt text - based on business logic]",
+              "keyword": "[Image - based on business logic and Category]",
+              "style": {}
+            },
+            "buttons": [
+              {
+                "label": "[Primary button label - based on business logic]",
+                "href": "[Primary button link - based on business logic]",
+                "variant": "primary",
+                "style": {}
+              },
+              {
+                "label": "[Secondary button label - based on business logic]",
+                "href": "[Secondary button link - based on business logic]",
+                "variant": "outline",
+                "style": {}
+              }
+            ],
+            "testimonial": {
+              "quote": {
+                "value": "[Testimonial quote - based on business logic (4–5 sentences)]",
+                "style": {}
+              },
+              "author": {
+                "value": "[Author name - based on business logic]",
+                "style": {}
+              },
+              "role": {
+                "value": "[Author role or designation - based on business logic]",
+                "style": {}
+              }
+            },
+            "className": "[Custom CSS classes - based on business logic]"
+          }
+        }
+      ]
+    }
+  ]
+}

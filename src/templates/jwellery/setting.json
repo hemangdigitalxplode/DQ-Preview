@@ -1,0 +1,1349 @@
+{
+    "templateId": "jwellery",
+    "theme": {
+        "background": "#ffffff",
+        "font": "Arial, sans-serif"
+    },
+    "globalComponents": [
+        {
+            "name": "header",
+            "style": {},
+            "props": {
+                "title": {
+                    "value": "[Title - based on business logic]",
+                    "style": {}
+                },
+                "image": {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image Alt Text - based on business logic]",
+                    "style": {}
+                },
+                "navLinks": [
+                    {
+                        "label": "Home",
+                        "href": "home",
+                        "style": {}
+                    },
+                    {
+                        "label": "About us",
+                        "href": "about",
+                        "style": {}
+                    },
+                    {
+                        "label": "Collection",
+                        "href": "services",
+                        "style": {}
+                    },
+                    {
+                        "label": "Contact us",
+                        "href": "contact",
+                        "style": {}
+                    }
+                ]
+            }
+        },
+        {
+            "name": "footer",
+            "style": {},
+            "props": {
+                "image": {
+                    "value": "[Image URL - based on business logic]",
+                    "alt": "[Image Alt Text - based on business logic]",
+                    "style": {}
+                },
+                "links": [
+                    {
+                        "label": "Home",
+                        "href": "home",
+                        "style": {}
+                    },
+                    {
+                        "label": "About",
+                        "href": "about",
+                        "style": {}
+                    },
+                    {
+                        "label": "Services",
+                        "href": "services",
+                        "style": {}
+                    },
+                    {
+                        "label": "Contact",
+                        "href": "contact",
+                        "style": {}
+                    }
+                ],
+                "collections": [
+                    {
+                        "label": "New Arrivals",
+                        "href": "new-arrivals",
+                        "style": {}
+                    },
+                    {
+                        "label": "Best Sellers",
+                        "href": "best-sellers",
+                        "style": {}
+                    },
+                    {
+                        "label": "Necklaces",
+                        "href": "necklaces",
+                        "style": {}
+                    },
+                    {
+                        "label": "Earrings",
+                        "href": "earrings",
+                        "style": {}
+                    },
+                    {
+                        "label": "Rings",
+                        "href": "rings",
+                        "style": {}
+                    }
+                ],
+                "customerCare": [
+                    {
+                        "label": "Contact Us",
+                        "href": "contact-us",
+                        "style": {}
+                    },
+                    {
+                        "label": "Shipping Info",
+                        "href": "shipping-info",
+                        "style": {}
+                    },
+                    {
+                        "label": "Returns & Exchanges",
+                        "href": "returns-exchanges",
+                        "style": {}
+                    },
+                    {
+                        "label": "FAQs",
+                        "href": "faqs",
+                        "style": {}
+                    },
+                    {
+                        "label": "Track Order",
+                        "href": "track-order",
+                        "style": {}
+                    }
+                ],
+                "contact": {
+                    "email": {
+                        "value": "[Email - based on business logic]",
+                        "style": {}
+                    },
+                    "phone": {
+                        "value": "[Phone - based on business logic]",
+                        "style": {}
+                    },
+                    "address": {
+                        "value": "[Address - based on business logic]",
+                        "style": {}
+                    }
+                },
+                "paragraphContent": {
+                    "value": "[ADORNIX Text - based on business logic]",
+                    "style": {}
+                },
+                "socials": {
+                    "items": [
+                        "[Social - Facebook | string]",
+                        "[Social - Instagram | string]",
+                        "[Social - Twitter | string]",
+                        "[Social - LinkedIn | string]"
+                    ],
+                    "style": {}
+                },
+                "copyright": {
+                    "value": "[Copyright Text - based on business logic]",
+                    "style": {}
+                },
+                "designBy": {
+                    "value": "Design by Tokotema",
+                    "style": {}
+                },
+                "termsOfUse": {
+                    "label": "Term of Use",
+                    "href": "terms-of-use",
+                    "style": {}
+                },
+                "privacyPolicy": {
+                    "label": "Privacy Policy",
+                    "href": "privacy-policy",
+                    "style": {}
+                },
+                "cookiePolicy": {
+                    "label": "Cookie Policy",
+                    "href": "cookie-policy",
+                    "style": {}
+                }
+            }
+        }
+    ],
+    "pages": [
+        {
+            "slug": "home",
+            "title": "[Title - based on business logic]",
+            "seo": {
+                "title": "[SEO Title - based on business logic]",
+                "description": "[SEO Description - based on business logic]"
+            },
+            "components": [
+                {
+                    "name": "hero-banner",
+                    "order": 0,
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "title": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subtitle": {
+                            "value": "[Subtitle - based on business logic]",
+                            "style": {}
+                        },
+                        "description": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "image": {
+                            "value": "[Image URL - based on business logic]",
+                            "alt": "[Image Alt Text - based on business logic]",
+                            "style": {}
+                        },
+                        "buttons": [
+                            {
+                                "label": {
+                                    "value": "[Button label - based on business logic]",
+                                    "style": {}
+                                },
+                                "path": "[Path - based on business logic]",
+                                "variant": "primary"
+                            },
+                            {
+                                "label": {
+                                    "value": "[Button label - based on business logic]",
+                                    "style": {}
+                                },
+                                "path": "[Path - based on business logic]",
+                                "variant": "secondary"
+                            }
+                        ],
+                        "alignment": {
+                            "value": "[Alignment (left/center/right) - based on business logic]",
+                            "style": {}
+                        }
+                    }
+                },
+                {
+                    "name": "features",
+                    "order": 1,
+                    "props": {
+                        "cards": [
+                            {
+                                "icon": {
+                                    "value": "[Icon - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]"
+                                },
+                                "heading": {
+                                    "value": "[Title - based on business logic]",
+                                    "style": {}
+                                },
+                                "subText": {
+                                    "value": "[Content text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "icon": {
+                                    "value": "[Icon - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]"
+                                },
+                                "heading": {
+                                    "value": "[Title - based on business logic]",
+                                    "style": {}
+                                },
+                                "subText": {
+                                    "value": "[Content text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "icon": {
+                                    "value": "[Icon - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]"
+                                },
+                                "heading": {
+                                    "value": "[Title - based on business logic]",
+                                    "style": {}
+                                },
+                                "subText": {
+                                    "value": "[Content text - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "what-we-do",
+                    "order": 2,
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "stats": [
+                            {
+                                "statsValue": {
+                                    "value": "[Number - based on business logic]",
+                                    "style": {}
+                                },
+                                "statsHeading": {
+                                    "value": "[Title - based on business logic]",
+                                    "style": {}
+                                },
+                                "statsDesc": {
+                                    "value": "[Title - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ],
+                        "image": {
+                            "value": "[Image URL - based on business logic]",
+                            "alt": "[Image Alt Text - based on business logic]",
+                            "style": {}
+                        }
+                    }
+                },
+                {
+                    "name": "client-logo",
+                    "order": 3,
+                    "style": {},
+                    "props": {
+                        "items": [
+                            {
+                                "image": {
+                                    "value": "[Jewellery Brand Logo URL - based on business logic]",
+                                    "alt": "[Gold Jewellery Brand - Logo]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Jewellery Brand Logo URL - based on business logic]",
+                                    "alt": "[Diamond Collection Brand - Logo]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Jewellery Brand Logo URL - based on business logic]",
+                                    "alt": "[Luxury Necklace Brand - Logo]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Jewellery Brand Logo URL - based on business logic]",
+                                    "alt": "[Premium Bridal Jewellery Brand - Logo]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "elvate-your-look",
+                    "order": 4,
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "link": {
+                            "value": "Explore Now",
+                            "path": "path-to-explore-now",
+                            "style": {}
+                        },
+                        "items": [
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Testimonial message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "Designer",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "@ Ayro UI",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "@ Ayro UI",
+                                        "style": {}
+                                    }
+                                ]
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Testimonial message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "Designer",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "@ Ayro UI",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "@ Ayro UI",
+                                        "style": {}
+                                    }
+                                ]
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Testimonial message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "New",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bold",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bestseller",
+                                        "style": {}
+                                    }
+                                ]
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Testimonial message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "New",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bold",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bestseller",
+                                        "style": {}
+                                    }
+                                ]
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Testimonial message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "New",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bold",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bestseller",
+                                        "style": {}
+                                    }
+                                ]
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Title message - based on business logic]",
+                                    "style": {}
+                                },
+                                "tags": [
+                                    {
+                                        "value": "New",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bold",
+                                        "style": {}
+                                    },
+                                    {
+                                        "value": "Bestseller",
+                                        "style": {}
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "whyus",
+                    "order": 5,
+                    "props": {
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "paragarph": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "imagetitle": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "link": {
+                            "value": "SEE BESTSELLERS",
+                            "path": "path-to-best-seller",
+                            "style": {}
+                        },
+                        "members": [
+                            {
+                                "icon": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Name - based on business logic]",
+                                    "style": {}
+                                },
+                                "para": {
+                                    "value": "[Role - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "icon": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Name - based on business logic]",
+                                    "style": {}
+                                },
+                                "para": {
+                                    "value": "[Role - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "adornix-moments",
+                    "order": 6,
+                    "props": {
+                        "eyebrow": {
+                            "value": "Adornix Moments",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "Jewelry That Truly Connects",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "Enim pellentesque faucibus nam quam praesent. Turpis adipiscing nibh sollicitudin id lorem integer adipiscing dolor.",
+                            "style": {}
+                        },
+                        "posts": [
+                            {
+                                "image": {
+                                    "value": "[Image URL]",
+                                    "alt": "Post 1",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "How to Care for Gold Jewelry",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "Short excerpt of the post",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "Read More",
+                                    "path": "path-to-post",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL]",
+                                    "alt": "Post 2",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "Minimalist Jewelry Looks for Work",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "Short excerpt of the post",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "get-started",
+                    "order": 7,
+                    "props": {
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "paraText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "cta": {
+                            "value": "[Button label - based on business logic]",
+                            "path": "[Path - based on business logic]",
+                            "style": {}
+                        },
+                        "cta2": {
+                            "value": "[Button label - based on business logic]",
+                            "path": "[Path - based on business logic]",
+                            "style": {}
+                        }
+                    }
+                },
+                {
+                    "name": "blog",
+                    "order": 8,
+                    "props": {
+                        "eyebrow": {
+                            "value": "Sparkle Journal",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "Where Jewelry Meets Lifestyle",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "Enim pellentesque faucibus nam quam praesent. Turpis adipiscing nibh sollicitudin id lorem integer adipiscing dolor.",
+                            "style": {}
+                        },
+                        "posts": [
+                            {
+                                "image": {
+                                    "value": "[Image URL]",
+                                    "alt": "Post 1",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "How to Care for Gold Jewelry",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "Short excerpt of the post",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "Read More",
+                                    "path": "path-to-post",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL]",
+                                    "alt": "Post 2",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "Minimalist Jewelry Looks for Work",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "Short excerpt of the post",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "Read More",
+                                    "path": "path-to-post",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "about",
+            "title": "[Title - based on business logic]",
+            "seo": {
+                "title": "[SEO Title - based on business logic]",
+                "description": "[SEO Description - based on business logic]"
+            },
+            "components": [
+                {
+                    "name": "about",
+                    "order": 0,
+                    "style": {},
+                    "props": {
+                        "title": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subTitle": {
+                            "value": "[Subtitle - based on business logic]",
+                            "style": {}
+                        },
+                        "content": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "year": {
+                            "title": {
+                                "value": "[Stat title - based on business logic]",
+                                "style": {}
+                            },
+                            "subTitle": {
+                                "value": "[Stat subtitle - based on business logic]",
+                                "style": {}
+                            }
+                        },
+                        "award": {
+                            "title": {
+                                "value": "[Stat title - based on business logic]",
+                                "style": {}
+                            },
+                            "subTitle": {
+                                "value": "[Stat subtitle - based on business logic]",
+                                "style": {}
+                            }
+                        },
+                        "project": {
+                            "title": {
+                                "value": "[Stat title - based on business logic]",
+                                "style": {}
+                            },
+                            "subTitle": {
+                                "value": "[Stat subtitle - based on business logic]",
+                                "style": {}
+                            }
+                        },
+                        "client": {
+                            "title": {
+                                "value": "[Stat title - based on business logic]",
+                                "style": {}
+                            },
+                            "subTitle": {
+                                "value": "[Stat subtitle - based on business logic]",
+                                "style": {}
+                            }
+                        },
+                        "anchor": {
+                            "value": "[Button label - based on business logic]",
+                            "style": {},
+                            "path": "[Path - based on business logic]"
+                        },
+                        "image": {
+                            "value": "[Image URL - based on business logic]",
+                            "alt": "[Image Alt Text - based on business logic]",
+                            "style": {}
+                        }
+                    }
+                },
+                {
+                    "name": "mission-vision",
+                    "order": 1,
+                    "style": {},
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "image": {
+                            "value": "[Image URL - based on business logic]",
+                            "alt": "[Image Alt Text - based on business logic]",
+                            "style": {}
+                        },
+                        "points": [
+                            {
+                                "title": {
+                                    "value": "[Point title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Point text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "title": {
+                                    "value": "[Point title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Point text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "title": {
+                                    "value": "[Point title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Point text - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "timeline",
+                    "order": 2,
+                    "style": {},
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "items": [
+                            {
+                                "step": {
+                                    "value": "[Step - based on business logic]",
+                                    "style": {}
+                                },
+                                "date": {
+                                    "value": "[Date - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Timeline title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Timeline text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "step": {
+                                    "value": "[Step - based on business logic]",
+                                    "style": {}
+                                },
+                                "date": {
+                                    "value": "[Date - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Timeline title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Timeline text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "step": {
+                                    "value": "[Step - based on business logic]",
+                                    "style": {}
+                                },
+                                "date": {
+                                    "value": "[Date - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Timeline title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Timeline text - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "step": {
+                                    "value": "[Step - based on business logic]",
+                                    "style": {}
+                                },
+                                "date": {
+                                    "value": "[Date - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Timeline title - based on business logic]",
+                                    "style": {}
+                                },
+                                "text": {
+                                    "value": "[Timeline text - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "contact",
+            "title": "[Title - based on business logic]",
+            "seo": {
+                "title": "[SEO Title - based on business logic]",
+                "description": "[SEO Description - based on business logic]"
+            },
+            "components": [
+                {
+                    "name": "contact",
+                    "order": 0,
+                    "style": {},
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "placeholders": {
+                            "name": {
+                                "value": "[Input placeholder - based on business logic]",
+                                "style": {}
+                            },
+                            "company": {
+                                "value": "[Input placeholder - based on business logic]",
+                                "style": {}
+                            },
+                            "email": {
+                                "value": "[Input placeholder - based on business logic]",
+                                "style": {}
+                            },
+                            "phone": {
+                                "value": "[Input placeholder - based on business logic]",
+                                "style": {}
+                            },
+                            "message": {
+                                "value": "[Input placeholder - based on business logic]",
+                                "style": {}
+                            }
+                        },
+                        "submit": {
+                            "value": "[Button label - based on business logic]",
+                            "style": {}
+                        },
+                        "details": {
+                            "phone": {
+                                "value": "[Phone - based on business logic]",
+                                "style": {}
+                            },
+                            "email": {
+                                "value": "[Email - based on business logic]",
+                                "style": {}
+                            },
+                            "address": {
+                                "value": "[Address - based on business logic]",
+                                "style": {}
+                            },
+                            "hours": {
+                                "value": "[Hours - based on business logic]",
+                                "style": {}
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "services",
+            "title": "[Title - based on business logic]",
+            "seo": {
+                "title": "[SEO Title - based on business logic]",
+                "description": "[SEO Description - based on business logic]"
+            },
+            "components": [
+                {
+                    "name": "service-hero-banner",
+                    "order": 0,
+                    "style": {},
+                    "props": {
+                        "tag": {
+                            "value": "[Section tag - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "headingHighlight": {
+                            "value": "[Highlight - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "primaryCta": {
+                            "label": {
+                                "value": "[Button label - based on business logic]",
+                                "style": {}
+                            },
+                            "path": "[Path - based on business logic]",
+                            "variant": "primary"
+                        },
+                        "secondaryCta": {
+                            "label": {
+                                "value": "[Button label - based on business logic]",
+                                "style": {}
+                            },
+                            "path": "[Path - based on business logic]",
+                            "variant": "secondary"
+                        },
+                        "image": {
+                            "value": "[Image URL - based on business logic]",
+                            "alt": "[Image Alt Text - based on business logic]",
+                            "style": {}
+                        },
+                        "overlay": {
+                            "quote": {
+                                "value": "[Quote - based on business logic]",
+                                "style": {}
+                            },
+                            "attribution": {
+                                "value": "[Attribution - based on business logic]",
+                                "style": {}
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "service",
+                    "order": 1,
+                    "style": {},
+                    "props": {
+                        "eyebrow": {
+                            "value": "[Section label - based on business logic]",
+                            "style": {}
+                        },
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "items": [
+                            {
+                                "title": {
+                                    "value": "[Service title - based on business logic]",
+                                    "style": {}
+                                },
+                                "description": {
+                                    "value": "[Service description - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "title": {
+                                    "value": "[Service title - based on business logic]",
+                                    "style": {}
+                                },
+                                "description": {
+                                    "value": "[Service description - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "title": {
+                                    "value": "[Service title - based on business logic]",
+                                    "style": {}
+                                },
+                                "description": {
+                                    "value": "[Service description - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "title": {
+                                    "value": "[Service title - based on business logic]",
+                                    "style": {}
+                                },
+                                "description": {
+                                    "value": "[Service description - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "blogs",
+            "title": "[Title - based on business logic]",
+            "seo": {
+                "title": "[SEO Title - based on business logic]",
+                "description": "[SEO Description - based on business logic]"
+            },
+            "components": [
+                {
+                    "name": "blogs",
+                    "order": 0,
+                    "style": {},
+                    "props": {
+                        "heading": {
+                            "value": "[Title - based on business logic]",
+                            "style": {}
+                        },
+                        "subText": {
+                            "value": "[Content text - based on business logic]",
+                            "style": {}
+                        },
+                        "posts": [
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            },
+                            {
+                                "image": {
+                                    "value": "[Image URL - based on business logic]",
+                                    "alt": "[Image Alt Text - based on business logic]",
+                                    "style": {}
+                                },
+                                "category": {
+                                    "value": "[Category - based on business logic]",
+                                    "style": {}
+                                },
+                                "title": {
+                                    "value": "[Post title - based on business logic]",
+                                    "style": {}
+                                },
+                                "excerpt": {
+                                    "value": "[Short excerpt - based on business logic]",
+                                    "style": {}
+                                },
+                                "link": {
+                                    "value": "[Button label - based on business logic]",
+                                    "path": "[Path - based on business logic]",
+                                    "style": {}
+                                }
+                            }
+                        ],
+                        "showMore": {
+                            "value": "[Button label - based on business logic]",
+                            "path": "[Path - based on business logic]",
+                            "style": {}
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
