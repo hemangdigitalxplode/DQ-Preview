@@ -1,3 +1,7 @@
+/* eslint-disable prettier/prettier */
+/* eslint-disable @typescript-eslint/no-empty-object-type */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* eslint-disable @next/next/no-html-link-for-pages */
 /* eslint-disable quotes */
 /* eslint-disable prettier/prettier */
 'use client'
@@ -54,6 +58,7 @@ export interface WhatWeDoProps {
     stats: Stats[] // service cards
     buttons?: Button[]
     image?: ValueProp
+    breadcrumb: breadcrumb
 }
 
 /* --------------------------------

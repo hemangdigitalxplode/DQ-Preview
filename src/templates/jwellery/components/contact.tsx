@@ -1,3 +1,6 @@
+/* eslint-disable prettier/prettier */
+/* eslint-disable @next/next/no-html-link-for-pages */
+/* eslint-disable prettier/prettier */
 /* eslint-disable jsx-quotes */
 /* eslint-disable prettier/prettier */
 import React from 'react'

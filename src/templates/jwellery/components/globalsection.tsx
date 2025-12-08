@@ -1,4 +1,6 @@
 /* eslint-disable prettier/prettier */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* eslint-disable prettier/prettier */
 'use client'
 
 import React from 'react'
@@ -11,10 +13,11 @@ import { Check, Star } from 'lucide-react'
  * Types — YOUR strategy
  * -------------------------------- */
 
-type Member = {
-    icon: ValueProp
+type ContactDetails = {
+    numbers: ValueProp
     title: ValueProp
     para: ValueProp
+    contact: ValueProp
 }
 
 export interface GlobalSectionProps {
@@ -23,7 +26,7 @@ export interface GlobalSectionProps {
     mapPath: ValueProp
     subText?: ValueProp
     paragarph: ValueProp
-    contact_details: Member[]
+    contact_details: ContactDetails[]
     link: ValueProp
 }
 
@@ -33,7 +36,7 @@ export interface GlobalSectionProps {
 const defaultProps: Required<
     Omit<GlobalSectionProps, 'renderAction' | 'subText'>
 > & {
-    subText?: GlobalSectionProps
+    subText?: ValueProp
 } = {
     heading: { value: 'Elegant Spaces Around The World', style: {} },
     mapPath: { value: 'ETHICAL SOURCING ', style: {} },
@@ -120,7 +123,6 @@ const GlobalSection: React.FC<GlobalSectionProps> = (props) => {
                         src={p?.mapPath?.value || ''}
                         width='100%'
                         height='350'
-                        allowFullScreen=''
                         loading='lazy'
                         className='rounded-xl shadow-md'
                     ></iframe>
@@ -139,7 +141,6 @@ const GlobalSection: React.FC<GlobalSectionProps> = (props) => {
                         className='text-4xl font-sans uppercase md:text-5xl font-normal text-gray-900 leading-tight'
                         style={p.subText?.style}
                     >
-
                         {p.heading.value}
                     </h2>
 
@@ -185,7 +186,7 @@ const GlobalSection: React.FC<GlobalSectionProps> = (props) => {
                             </p>
 
                             <p
-                                className='mt-2 text-[#000] font-semibold flex items-center justify-center gap-2'
+                                className='mt-2 text-black font-semibold flex items-center justify-center gap-2'
                                 style={item.contact.style}
                             >
                                 <img
