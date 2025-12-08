@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 'use client'
 
 import React from 'react'
@@ -32,7 +33,7 @@ const defaultProps: Required<Omit<Features, 'renderAction'>> & {
       icon: {
         value: '',
         alt: '',
-        style: {}
+        style: {},
       },
       heading: {
         value: 'Quality Assured',
@@ -41,7 +42,7 @@ const defaultProps: Required<Omit<Features, 'renderAction'>> & {
       subText: {
         value:
           'Enim pellentesque faucibus nam quam praesent. Turpis adipiscing nibh sollicitudin id lorem integer adipiscing dolor adipiscing nibh',
-        style: {}
+        style: {},
       },
     },
     {
@@ -49,7 +50,6 @@ const defaultProps: Required<Omit<Features, 'renderAction'>> & {
         value: '',
         alt: '',
         style: {},
-        
       },
       heading: {
         value: 'Free Shipping',

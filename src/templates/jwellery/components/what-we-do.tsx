@@ -1,3 +1,5 @@
+/* eslint-disable quotes */
+/* eslint-disable prettier/prettier */
 'use client'
 
 import { Link } from 'lucide-react'
@@ -36,7 +38,12 @@ type Button = {
     path: string // href
     variant?: 'primary' | 'secondary' | string
     style?: React.CSSProperties
+}
 
+type breadcrumb = {
+    title: ValueProp
+    home: ValueProp
+    current: ValueProp
 }
 
 export interface WhatWeDoProps {
@@ -66,9 +73,15 @@ const defaultProps: Required<
     },
 
     image: {
-        value: 'https://adornix.tokotema.xyz/wp-content/uploads/2025/07/image-16.jpg',
+        value:
+            'https://adornix.tokotema.xyz/wp-content/uploads/2025/07/image-16.jpg',
         alt: { value: 'Image description', style: {} },
         style: {},
+    },
+    breadcrumb: {
+        title: { value: "ABOUT US", style: {} },
+        home: { value: "HOME", style: {} },
+        current: { value: "ABOUT US", style: {} }
     },
 
     stats: [
@@ -142,6 +155,25 @@ const WhatWeDo: React.FC<WhatWeDoProps> = (props) => {
 
     return (
         <>
+            {/* ---------------- BREADCRUMB SECTION ---------------- */}
+            <div className='bg-[#d4cfc7] py-10'>
+                <div className='max-w-7xl mx-auto px-4 flex justify-between items-center'>
+
+                    <h1 className='uppercase text-xl font-sans font-medium'>
+                        {defaultProps.breadcrumb.title.value}
+                    </h1>
+
+                    <nav className='text-sm text-gray-700 flex gap-2'>
+                        <a href='/' className='hover:underline'>
+                            {defaultProps.breadcrumb.home.value}
+                        </a>
+                        <span>/</span>
+                        <span>
+                            {defaultProps.breadcrumb.current.value}
+                        </span>
+                    </nav>
+                </div>
+            </div>
             {/* New code */}
             <section className='max-w-7xl mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center'>
                 {p.image && (
@@ -176,7 +208,6 @@ const WhatWeDo: React.FC<WhatWeDoProps> = (props) => {
                             {p.subText.value}
                         </p>
                     )}
-
 
                     {/* <button className=''>LEARN MORE ABOUT US</button> */}
 
@@ -216,7 +247,6 @@ const WhatWeDo: React.FC<WhatWeDoProps> = (props) => {
                     </div>
                 </div>
             </section>
-
         </>
     )
 }

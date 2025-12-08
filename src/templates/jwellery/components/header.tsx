@@ -44,8 +44,6 @@ const headerDefault: Required<Omit<HeaderGCProps, 'renderAction'>> = {
     { label: 'HOME', href: 'home', style: {} },
     { label: 'ABOUT US', href: 'about', style: {} },
     { label: 'COLLECTIONS', href: 'services', style: {} },
-    { label: 'PAGES', href: 'pages', style: {} },
-    { label: 'CONTACT US', href: 'contact', style: {} },
   ],
   background: '',
   className: '',
@@ -63,7 +61,6 @@ const Header: React.FC<HeaderGCProps> = (props) => {
   return (
     <header
       className={`sticky top-0 left-0 w-full bg-white/80 backdrop-blur-sm z-50 ${finalProps.className}`}
-
       style={{ ...(finalProps.style || {}) }}
     >
       <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5 flex items-center justify-between'>
@@ -112,7 +109,7 @@ const Header: React.FC<HeaderGCProps> = (props) => {
             href='#'
             className='bg-[#8c722d] text-white px-4 py-2 rounded-md hover:bg-[#7a6427] transition-all md:px-6 md:py-2 md:rounded-full'
           >
-            SHOP NOW
+            CONTACT US
           </Link>
         </div>
 

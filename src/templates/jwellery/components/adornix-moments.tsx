@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 'use client'
 
 import Image from 'next/image'
@@ -152,11 +153,11 @@ const AdornixMoments: React.FC<AdornixMomentsProps> = (props) => {
                     </p>
                   )}
 
-        
-                    <h3 className='mt-3 text-2xl uppercase font-sans font-400 text-slate-900 hover:text-[#8c722d] transition-colors duration-300'>
-                      {post.title.value}
-                    </h3>
-              
+
+                  <h3 className='mt-3 text-2xl uppercase font-sans font-400 text-slate-900 hover:text-[#8c722d] transition-colors duration-300'>
+                    {post.title.value}
+                  </h3>
+
                 </div>
               </article>
             ))}

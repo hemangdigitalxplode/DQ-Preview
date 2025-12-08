@@ -11,21 +11,21 @@ import Image from 'next/image'
    -------------------------- */
 
 type Button = {
-  label: ValueProp 
-  path: string 
+  label: ValueProp
+  path: string
   variant?: 'primary' | 'secondary' | string
   style?: React.CSSProperties
 }
 
 export interface HeroBannerProps {
   renderAction?: 'preview' | 'live' | string
-  eyebrow?: ValueProp 
+  eyebrow?: ValueProp
   title: ValueProp
-  subtitle?: ValueProp 
-  description?: ValueProp 
-  image?: ValueProp 
+  subtitle?: ValueProp
+  description?: ValueProp
+  image?: ValueProp
   buttons?: Button[]
-  alignment?: ValueProp 
+  alignment?: ValueProp
 }
 
 /* --------------------------
@@ -87,7 +87,6 @@ const HeroBanner: React.FC<HeroBannerProps> = (props) => {
 
   return (
     <>
-
       <section className='relative bg-white text-slate-900 pt-5 overflow-hidden'>
         <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10'>
           {/* Left: Text */}
@@ -168,7 +167,6 @@ const HeroBanner: React.FC<HeroBannerProps> = (props) => {
             )}
           </div>
         </div>
-
       </section>
     </>
   )
